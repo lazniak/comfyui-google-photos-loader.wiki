@@ -1,5 +1,7 @@
 # Installation
 
+This guide will walk you through the process of installing the ComfyUI Google Photos Loader plugin.
+
 ## Prerequisites
 
 - ComfyUI installed and working
@@ -22,7 +24,7 @@
    pip install -r requirements.txt
    ```
 
-   The `requirements.txt` file includes the following dependencies [requirements.txt](requirements.txt):
+   The `requirements.txt` file includes the following dependencies:
    - aiohttp>=3.7.4
    - google-auth-oauthlib>=0.4.1
    - google-auth>=1.30.0
@@ -57,4 +59,10 @@ If you encounter any issues during installation, please check the following:
 3. Check that all dependencies were installed correctly.
 4. Look for any error messages in the ComfyUI console.
 
-For more detailed troubleshooting, see the [Troubleshooting](Troubleshooting) page.
+## Next Steps
+
+Once you have successfully installed the plugin, proceed to the [Configuration](3-Configuration) page to set up your Google Cloud Project and obtain the necessary credentials.
+
+For usage instructions and details on each node, refer to the [Usage Guide](4-Usage).
+
+If you encounter any problems or have questions, don't hesitate to [open an issue](https://github.com/lazniak/comfyui-google-photos-loader/issues) on our GitHub repository.
