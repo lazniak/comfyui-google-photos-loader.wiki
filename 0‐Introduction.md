@@ -33,12 +33,12 @@ ComfyUI Google Photos Loader is a plugin designed to enhance ComfyUI's capabilit
 
 To begin using the ComfyUI Google Photos Loader:
 
-1. [Install the plugin](Installation.md) in your ComfyUI environment.
-2. [Configure your Google Cloud Project](Configuration.md) to obtain necessary credentials.
-3. [Authenticate with Google Photos](Usage.md#google-photos-loginlogout) using the provided nodes.
-4. Start exploring the various nodes to [load](Usage.md#google-photos-images-loader), [filter](Usage.md#content-filter-node), and manipulate your Google Photos images within ComfyUI.
+1. [Install the plugin](2-Installation) in your ComfyUI environment.
+2. [Configure your Google Cloud Project](3-Configuration) to obtain necessary credentials.
+3. [Authenticate with Google Photos](4-Usage#google-photos-loginlogout) using the provided nodes.
+4. Start exploring the various nodes to [load](4-Usage#google-photos-images-loader), [filter](4-Usage#content-filter-node), and manipulate your Google Photos images within ComfyUI.
 
-For detailed information on each feature and node, please refer to the [Usage Guide](Usage.md).
+For detailed information on each feature and node, please refer to the [Usage Guide](4-Usage).
 
 ## Compatibility
 
