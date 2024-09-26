@@ -12,13 +12,18 @@ This plugin integrates Google Photos with ComfyUI, allowing you to easily load a
 
 ## Quick Start
 
-1. [Install the plugin](Installation)
-2. [Configure your Google Cloud Project](Configuration)
-3. [Authenticate with Google Photos](Usage#authentication)
-4. [Start loading images](Usage#loading-images)
+1. [Install the plugin](2-Installation)
+2. [Configure your Google Cloud Project](3-Configuration)
+3. [Authenticate with Google Photos](4-Usage#google-photos-loginlogout)
+4. [Start loading images](4-Usage#google-photos-images-loader)
 
 For detailed information on each feature, please check the sidebar for specific pages.
 
+## Learn More
+
+- For an overview of the plugin and its capabilities, see the [Introduction](0-Introduction).
+- For detailed usage instructions, refer to the [Usage Guide](4-Usage).
+
 ## Need Help?
 
-If you encounter any issues or have questions, please check the [Troubleshooting](Troubleshooting) page or [FAQ](FAQ). If you can't find an answer, feel free to [open an issue](https://github.com/lazniak/comfyui-google-photos-loader/issues) on our GitHub repository.
+If you encounter any issues or have questions, please check the Troubleshooting page (if available) or open an issue on our [GitHub repository](https://github.com/lazniak/comfyui-google-photos-loader/issues).
