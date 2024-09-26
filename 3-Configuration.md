@@ -1,19 +1,27 @@
 # Configuration
 
+This guide will walk you through the process of configuring the ComfyUI Google Photos Loader plugin to work with your Google Cloud Project.
+
 ## Setting up Google Cloud Project
 
 1. Go to the [Google Cloud Console](https://console.cloud.google.com/).
 2. Create a new project or select an existing one.
-3. Enable the Google Photos Library API for your project.
-4. Create credentials (OAuth 2.0 Client ID) for a desktop application.
-5. Download the client configuration and save it as `client_secrets.json` in the plugin directory.
+3. Enable the Google Photos Library API for your project:
+   - In the sidebar, navigate to "APIs & Services" > "Library".
+   - Search for "Google Photos Library API" and enable it.
+4. Create credentials (OAuth 2.0 Client ID) for a desktop application:
+   - Go to "APIs & Services" > "Credentials".
+   - Click "Create Credentials" and select "OAuth client ID".
+   - Choose "Desktop app" as the application type.
+   - Give your client ID a name and click "Create".
+5. Download the client configuration and save it as `client_secrets.json`.
 
 ## Configuring the Plugin
 
-1. Place the `client_secrets.json` file in the plugin directory. The default path is set in [google_photos_loader.py](google_photos_loader.py):
+1. Place the `client_secrets.json` file in the plugin directory. The default path is:
 
-   ```python
-   client_secrets_file = os.path.join(PLUGIN_DIR, "client_secrets.json")
+   ```
+   /path/to/ComfyUI/custom_nodes/comfyui-google-photos-loader/client_secrets.json
    ```
 
 2. If you want to use a different location for the client secrets file, you can specify it when using the Google Photos nodes in ComfyUI.
@@ -28,16 +36,23 @@ The plugin uses OAuth 2.0 for authentication. The first time you use a Google Ph
 4. You'll be redirected to a local page with an authorization code.
 5. The plugin will automatically capture this code and complete the authentication process.
 
-The authentication token is securely stored for future use. You can manage authentication using the Google Photos Login/Logout node [google_photos_utils.py](google_photos_utils.py).
+The authentication token is securely stored for future use. You can manage authentication using the Google Photos Login/Logout node.
 
 ## Cache Configuration
 
-The plugin uses a local cache to store processed images for faster access. You can configure the cache size and clear it using the Cache Manager node [google_photos_utils.py](google_photos_utils.py).
+The plugin uses a local cache to store processed images for faster access. You can configure the cache size and clear it using the Cache Manager node in ComfyUI.
 
 Default cache directory:
 
-```python
-CACHE_DIR = os.path.join(PLUGIN_DIR, "image_cache")
+```
+/path/to/ComfyUI/custom_nodes/comfyui-google-photos-loader/image_cache
 ```
 
-You can adjust the maximum cache size or clear the cache entirely through the Cache Manager node in ComfyUI.
+## Next Steps
+
+Once you have completed the configuration:
+
+1. Start ComfyUI and verify that the Google Photos nodes are available.
+2. Refer to the [Usage Guide](4-Usage) for detailed instructions on how to use each node.
+
+If you encounter any issues during configuration, please check the [Installation](2-Installation) page for troubleshooting tips or [open an issue](https://github.com/lazniak/comfyui-google-photos-loader/issues) on our GitHub repository.
