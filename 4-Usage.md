@@ -14,6 +14,8 @@ This guide provides detailed information on how to use each node in the ComfyUI 
 
 ## Google Photos Login/Logout
 
+![Login Node](login.png)
+
 This node manages authentication with Google Photos.
 
 **Inputs:**
@@ -25,9 +27,9 @@ This node manages authentication with Google Photos.
 2. The first time you log in, you'll need to follow the URL provided in the console and grant permissions.
 3. Use "LOGOUT" to clear the stored credentials.
 
-**Reference:** [google_photos_utils.py](google_photos_utils.py)
-
 ## Google Photos Images Loader
+
+![Images Loader Node](images.png)
 
 This node loads images from your Google Photos library.
 
@@ -51,9 +53,9 @@ This node loads images from your Google Photos library.
 1. Configure the inputs as needed.
 2. Connect the output to other nodes that accept image inputs.
 
-**Reference:** [google_photos_loader.py](google_photos_loader.py)
-
 ## Google Photos Album Lister
+
+![Album Lister Node](lister.png)
 
 This node lists albums from your Google Photos library.
 
@@ -68,9 +70,9 @@ This node lists albums from your Google Photos library.
 1. Run this node to get a list of your Google Photos albums.
 2. Use the output with the Album Selector node.
 
-**Reference:** [album_lister.py](album_lister.py)
-
 ## Google Photos Album Selector
+
+![Album Selector Node](selector.png)
 
 This node allows you to select a specific album from the list provided by the Album Lister.
 
@@ -85,9 +87,9 @@ This node allows you to select a specific album from the list provided by the Al
 2. Select an album from the dropdown.
 3. Use the output album_id with the Album Loader.
 
-**Reference:** [album_selector.py](album_selector.py)
-
 ## Google Photos Album Loader
+
+![Album Loader Node](album.png)
 
 This node loads images from a specific Google Photos album.
 
@@ -107,9 +109,9 @@ This node loads images from a specific Google Photos album.
 2. Configure other inputs as needed.
 3. Connect the output to other nodes that accept image inputs.
 
-**Reference:** [google_photos_album_loader.py](google_photos_album_loader.py)
-
 ## Content Filter Node
+
+![Content Filter Node](content.png)
 
 This node creates a filter for content categories in Google Photos.
 
@@ -123,9 +125,9 @@ This node creates a filter for content categories in Google Photos.
 1. Select the content categories you want to include.
 2. Connect the output to the `positive_custom_filters` or `negative_custom_filters` input of an Images Loader or Album Loader node.
 
-**Reference:** [content_filter_node.py](content_filter_node.py)
-
 ## Date Picker Node
+
+![Date Picker Node](date.png)
 
 This node allows you to select a specific date for filtering images.
 
@@ -141,9 +143,9 @@ This node allows you to select a specific date for filtering images.
 1. Set the desired year, month, and day.
 2. Use the output with the Images Loader or Album Loader nodes for date filtering.
 
-**Reference:** [date_picker_node.py](date_picker_node.py)
-
 ## Cache Manager
+
+![Cache Manager Node](cache.png)
 
 This node manages the image cache for the plugin.
 
@@ -156,6 +158,10 @@ This node manages the image cache for the plugin.
 2. Set `clear_cache` to True if you want to clear the entire cache.
 3. Run this node periodically to manage cache size.
 
-**Reference:** [google_photos_utils.py](google_photos_utils.py)
-
 Remember to authenticate using the Login/Logout node before using any other nodes. Always respect Google's terms of service and API usage limits when using this plugin.
+
+## Additional Resources
+
+- For installation instructions, see the [Installation Guide](2-Installation).
+- For configuration details, refer to the [Configuration Guide](3-Configuration).
+- If you encounter any issues, please check our [GitHub Issues](https://github.com/lazniak/comfyui-google-photos-loader/issues) page or open a new issue.
