@@ -14,7 +14,7 @@ This guide provides detailed information on how to use each node in the ComfyUI 
 
 ## Google Photos Login/Logout
 
-![Login Node](login.png)
+![Login Node](https://github.com/lazniak/comfyui-google-photos-loader/blob/main/login.png)
 
 This node manages authentication with Google Photos.
 
@@ -29,7 +29,7 @@ This node manages authentication with Google Photos.
 
 ## Google Photos Images Loader
 
-![Images Loader Node](images.png)
+![Images Loader Node](https://github.com/lazniak/comfyui-google-photos-loader/blob/main/images.png)
 
 This node loads images from your Google Photos library.
 
@@ -55,7 +55,7 @@ This node loads images from your Google Photos library.
 
 ## Google Photos Album Lister
 
-![Album Lister Node](lister.png)
+![Album Lister Node](https://github.com/lazniak/comfyui-google-photos-loader/blob/main/lister.png)
 
 This node lists albums from your Google Photos library.
 
@@ -72,7 +72,7 @@ This node lists albums from your Google Photos library.
 
 ## Google Photos Album Selector
 
-![Album Selector Node](selector.png)
+![Album Selector Node](https://github.com/lazniak/comfyui-google-photos-loader/blob/main/selector.png)
 
 This node allows you to select a specific album from the list provided by the Album Lister.
 
@@ -89,7 +89,7 @@ This node allows you to select a specific album from the list provided by the Al
 
 ## Google Photos Album Loader
 
-![Album Loader Node](album.png)
+![Album Loader Node](https://github.com/lazniak/comfyui-google-photos-loader/blob/main/album.png)
 
 This node loads images from a specific Google Photos album.
 
@@ -111,7 +111,7 @@ This node loads images from a specific Google Photos album.
 
 ## Content Filter Node
 
-![Content Filter Node](content.png)
+![Content Filter Node](https://github.com/lazniak/comfyui-google-photos-loader/blob/main/content.png)
 
 This node creates a filter for content categories in Google Photos.
 
@@ -127,7 +127,7 @@ This node creates a filter for content categories in Google Photos.
 
 ## Date Picker Node
 
-![Date Picker Node](date.png)
+![Date Picker Node](https://github.com/lazniak/comfyui-google-photos-loader/blob/main/date.png)
 
 This node allows you to select a specific date for filtering images.
 
@@ -145,7 +145,7 @@ This node allows you to select a specific date for filtering images.
 
 ## Cache Manager
 
-![Cache Manager Node](cache.png)
+![Cache Manager Node](https://github.com/lazniak/comfyui-google-photos-loader/blob/main/cache.png)
 
 This node manages the image cache for the plugin.
 
